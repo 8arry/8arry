@@ -35,4 +35,4 @@ M.Sc. Information Engineering @ TUM · AI Engineer Intern @ BMW Group · Munich,
 
 ## 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/rui-tang-01b6a9256) · rui.barry.tang@gmail.com · Open to AI / software engineering roles from 04.2027
+[LinkedIn](https://www.linkedin.com/in/rui-tang-01b6a9256) · rui.barry.tang@gmail.com
